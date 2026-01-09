@@ -1,5 +1,5 @@
 # fased-verilog
-Verilog code for the paper (https://www.computer.org/csdl/journal/ca/5555/01/11269714/2bXL0s8Srw4) including baselines and Fased MAC (Multiply-Accumulate) designs, along with scripts for simulation and synthesis.
+Verilog code for the IEEE CAL paper "Fusing adds and shifts for efficient dot products" (http://doi.org/10.1109/LCA.2025.3637718) including baselines and Fased MAC (Multiply-Accumulate) designs, along with scripts for simulation and synthesis.
 
 Results from the paper were obtained with the following software versions:
 - ubuntu 22.04
